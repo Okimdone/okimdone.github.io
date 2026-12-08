@@ -1,0 +1,14 @@
+{
+  "name": "okimdone.github.io",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Personal website of Achraf Bougadre, hosted on GitHub Pages.",
+  "scripts": {
+    "build:css": "sass --no-source-map static/scss:static/css && sass --no-source-map --style=compressed static/scss/home.scss:static/css/home.min.css static/scss/blog.scss:static/css/blog.min.css static/scss/blog-page.scss:static/css/blog-page.min.css",
+    "watch:css": "sass --no-source-map --watch static/scss:static/css",
+    "blog:list": "python3 blog/blog-list-gen.py"
+  },
+  "devDependencies": {
+    "sass": "^1.80.0"
+  }
+}

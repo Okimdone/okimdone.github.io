@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://okimdone.github.io/sitemap.xml

@@ -1,1 +1,9 @@
-[{"href": "blog-pages/VIM-Fundamentals.html", "title": "VIM Fundamentals", "intro": " Vim is a highly configurable text editor built to make creating and changing any kind of text very\n                efficient.", "ctime": "2022-08-18 15:01:33.016932+00:00", "ctime_str": "August. 18, 2022"}]
+[
+  {
+    "href": "blog-pages/VIM-Fundamentals.html",
+    "title": "VIM Fundamentals",
+    "intro": "Vim is a highly configurable text editor built to make creating and changing any kind of text very efficient.",
+    "ctime": "2022-08-18T00:00:00+00:00",
+    "ctime_str": "August 18, 2022"
+  }
+]
