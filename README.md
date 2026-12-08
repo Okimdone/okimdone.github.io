@@ -1,7 +1,8 @@
 # okimdone.github.io
 
-Personal website of **Achraf Bougadre** — a small static site built with plain
-HTML and SCSS. It is hosted directly on GitHub Pages: no server, no framework,
+Personal website of **Achraf Bougadre** — a data engineer building production
+ETL/ELT pipelines and PostgreSQL warehouses. It is a small static site built with
+plain HTML and SCSS, hosted directly on GitHub Pages: no server, no framework,
 and no build step is needed to deploy.
 
 ## Structure
@@ -23,6 +24,17 @@ and no build step is needed to deploy.
 │   └── imgs/, cv/
 └── .nojekyll               # Serve files as-is (no Jekyll processing)
 ```
+
+## Home page content
+
+The home page is a single scroll: hero, focus areas, selected work, experience,
+education and certifications, toolbox, writing, and contact. Its content is kept
+in sync with `static/cv/RESUME_ACHRAF_BOUGADRE.pdf`; update both when the CV
+changes.
+
+The toolbox intentionally keeps a few extra tools and technologies beyond the
+CV, alongside the core stack listed on the resume. The selected work section also
+includes older portfolio projects that are not on the current one-page CV.
 
 ## Local preview
 
@@ -87,9 +99,9 @@ then the file modification time.
 The repository is already a user site (`okimdone.github.io`), so anything pushed
 to the default branch is published from the repository root.
 
-1. Push to `main`.
+1. Push to `master`.
 2. In **Settings → Pages**, choose **Deploy from a branch**,
-   branch `main`, folder `/ (root)`.
+   branch `master`, folder `/ (root)`.
 3. Wait for the Pages build, then open <https://okimdone.github.io>.
 
 Since `.nojekyll` is present, GitHub serves the files exactly as committed.
