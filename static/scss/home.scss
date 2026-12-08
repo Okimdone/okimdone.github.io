@@ -696,13 +696,18 @@ main {
 
     .timeline-meta {
         display: flex;
-        gap: 0.8rem;
+        flex-wrap: wrap;
+        gap: 0.2rem 0.8rem;
         margin-bottom: 0.45rem;
         font-family: base.$font-mono;
         font-size: 0.6rem;
         letter-spacing: 0.1em;
         text-transform: uppercase;
         color: base.$muted;
+
+        span {
+            white-space: nowrap;
+        }
 
         span:last-child {
             color: rgba(255, 255, 255, 0.35);

@@ -1024,13 +1024,17 @@ main {
 }
 .timeline-item .timeline-meta {
   display: flex;
-  gap: 0.8rem;
+  flex-wrap: wrap;
+  gap: 0.2rem 0.8rem;
   margin-bottom: 0.45rem;
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
   font-size: 0.6rem;
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: #9292a0;
+}
+.timeline-item .timeline-meta span {
+  white-space: nowrap;
 }
 .timeline-item .timeline-meta span:last-child {
   color: rgba(255, 255, 255, 0.35);
