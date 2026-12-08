@@ -6,36 +6,46 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Page not found — Achraf Bougadre</title>
     <meta name="robots" content="noindex">
-    <meta name="theme-color" content="#111111">
+    <meta name="theme-color" content="#07070a">
     <link rel="icon" href="/favicon.ico" sizes="any">
     <link rel="stylesheet" href="/static/css/home.min.css">
 </head>
 
 <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="bg-grid" aria-hidden="true"></div>
+
     <div class="header-container">
         <header>
-            <a class="header-logo" href="/">Achraf Bougadre</a>
+            <a class="header-logo" href="/">
+                <span class="logo-mark" aria-hidden="true">AB</span>
+                Achraf Bougadre
+            </a>
             <nav class="site-nav" aria-label="Main navigation">
                 <a href="/">Home</a>
                 <a href="/blog/">Blog</a>
-                <a href="/static/cv/RESUME_ACHRAF_BOUGADRE.pdf" target="_blank" rel="noopener">Resume</a>
+                <a class="nav-cta" href="/static/cv/RESUME_ACHRAF_BOUGADRE.pdf" target="_blank"
+                    rel="noopener">Resume ↗</a>
             </nav>
         </header>
     </div>
 
-    <main>
+    <main id="main">
         <section class="page-message">
+            <p class="eyebrow">// Signal lost</p>
             <h1>404</h1>
             <p>This page does not exist. It may have been moved or removed.</p>
-            <a href="/">Back to the home page</a>
+            <a class="btn btn-ghost" href="/">Back to the home page <span class="arrow" aria-hidden="true">→</span></a>
         </section>
     </main>
 
     <footer>
-        <div class="footer__item">
-            <p>Copyright © <span data-year>2026</span> Achraf Bougadre</p>
+        <div class="footer-note">
+            <strong>© <span data-year>2026</span> Achraf Bougadre</strong>
+            <span>Built with plain HTML, SCSS &amp; GitHub Pages.</span>
         </div>
     </footer>
+
     <script src="/static/js/main.js" defer></script>
 </body>
 

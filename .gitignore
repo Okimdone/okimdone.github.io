@@ -1,0 +1,8 @@
+# Build tooling (never needed by GitHub Pages)
+node_modules/
+.sass-cache/
+
+# Editor / OS noise
+.DS_Store
+Thumbs.db
+*.log

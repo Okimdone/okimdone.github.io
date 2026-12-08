@@ -10,7 +10,7 @@
     <meta name="description"
         content="Blog posts by Achraf Bougadre about data science, data engineering, development tools and more.">
     <meta name="author" content="Achraf Bougadre">
-    <meta name="theme-color" content="#111111">
+    <meta name="theme-color" content="#07070a">
     <link rel="canonical" href="https://okimdone.github.io/blog/">
 
     <meta property="og:type" content="website">
@@ -26,25 +26,27 @@
 
 <body>
     <a class="skip-link" href="#main">Skip to content</a>
-
-    <div class="scan-lines" aria-hidden="true">
-        <div></div>
-    </div>
+    <div class="bg-grid" aria-hidden="true"></div>
 
     <div class="header-container">
         <header>
-            <a class="header-logo" href="/">Achraf Bougadre</a>
+            <a class="header-logo" href="/">
+                <span class="logo-mark" aria-hidden="true">AB</span>
+                Achraf Bougadre
+            </a>
             <nav class="site-nav" aria-label="Main navigation">
                 <a href="/">Home</a>
                 <a href="/blog/" aria-current="page">Blog</a>
-                <a href="/static/cv/RESUME_ACHRAF_BOUGADRE.pdf" target="_blank" rel="noopener">Resume</a>
+                <a class="nav-cta" href="/static/cv/RESUME_ACHRAF_BOUGADRE.pdf" target="_blank"
+                    rel="noopener">Resume ↗</a>
             </nav>
         </header>
     </div>
 
     <main id="main" class="blog-main">
         <header class="blog-heading">
-            <h1>Blog</h1>
+            <p class="eyebrow">// Notes from the terminal</p>
+            <h1><span>Blog</span></h1>
             <p>Notes on data, engineering, and the tools I use.</p>
         </header>
 
@@ -60,7 +62,12 @@
     </main>
 
     <footer>
-        <div class="footer__item socials">
+        <div class="footer-note">
+            <strong>© <span data-year>2026</span> Achraf Bougadre</strong>
+            <span>Built with plain HTML, SCSS &amp; GitHub Pages.</span>
+        </div>
+
+        <div class="socials">
             <ul>
                 <li>
                     <a href="mailto:abougadre@gmail.com" target="_blank" rel="noopener noreferrer" class="email"
@@ -106,11 +113,6 @@
                     </a>
                 </li>
             </ul>
-        </div>
-        <div class="footer__item">
-            <p>
-                Copyright © <span data-year>2026</span> Achraf Bougadre
-            </p>
         </div>
     </footer>
 

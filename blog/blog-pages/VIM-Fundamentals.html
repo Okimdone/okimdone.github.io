@@ -11,7 +11,7 @@
     <meta name="description"
         content="A practical introduction to Vim: terminology, modes, navigation, customization, plugins, search and replace.">
     <meta name="author" content="Achraf Bougadre">
-    <meta name="theme-color" content="#111111">
+    <meta name="theme-color" content="#07070a">
     <link rel="canonical" href="https://okimdone.github.io/blog/blog-pages/VIM-Fundamentals.html">
 
     <meta property="og:type" content="article">
@@ -28,20 +28,26 @@
 
 <body>
     <a class="skip-link" href="#main">Skip to content</a>
+    <div class="bg-grid" aria-hidden="true"></div>
 
     <div class="header-container">
         <header>
-            <a class="header-logo" href="/">Achraf Bougadre</a>
+            <a class="header-logo" href="/">
+                <span class="logo-mark" aria-hidden="true">AB</span>
+                Achraf Bougadre
+            </a>
             <nav class="site-nav" aria-label="Main navigation">
                 <a href="/">Home</a>
                 <a href="/blog/" aria-current="page">Blog</a>
-                <a href="/static/cv/RESUME_ACHRAF_BOUGADRE.pdf" target="_blank" rel="noopener">Resume</a>
+                <a class="nav-cta" href="/static/cv/RESUME_ACHRAF_BOUGADRE.pdf" target="_blank"
+                    rel="noopener">Resume ↗</a>
             </nav>
         </header>
     </div>
     <main id="main">
         <d-title data-date="2022-08-18">
             <a class="back-link" href="/blog/">← All posts</a>
+            <p class="article-kicker">// Article — August 18, 2022</p>
             <h1 id="vim">VIM Fundamentals</h1>
             <p> Vim is a highly configurable text editor built to make creating and changing any kind of text very
                 efficient.</p>
@@ -287,7 +293,7 @@ set smartindent
         </d-article>
     </main>
     <footer>
-        <div class="footer__item socials">
+        <div class="socials">
             <ul>
                 <li>
                     <a href="mailto:abougadre@gmail.com" target="_blank" rel="noopener noreferrer" class="email"
@@ -337,10 +343,9 @@ set smartindent
                 </li>
             </ul>
         </div>
-        <div class="footer__item">
-            <p>
-                Copyright © <span data-year>2026</span> Achraf Bougadre
-            </p>
+        <div class="footer-note">
+            <strong>© <span data-year>2026</span> Achraf Bougadre</strong>
+            <span>Built with plain HTML, SCSS &amp; GitHub Pages.</span>
         </div>
     </footer>
 </body>
