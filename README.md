@@ -27,10 +27,10 @@ and no build step is needed to deploy.
 
 ## Home page content
 
-The home page is a single scroll: hero, focus areas, selected work, experience,
-education and certifications, toolbox, writing, and contact. Its content is kept
-in sync with `static/cv/RESUME_ACHRAF_BOUGADRE.pdf`; update both when the CV
-changes.
+The home page is a single scroll: hero, impact metrics, focus areas, selected
+work, experience, education and certifications, toolbox, writing, and contact.
+Its content is kept in sync with `static/cv/RESUME_ACHRAF_BOUGADRE.pdf`; update
+both when the CV changes.
 
 The toolbox intentionally keeps a few extra tools and technologies beyond the
 CV, alongside the core stack listed on the resume. The selected work section also
